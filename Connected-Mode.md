@@ -15,9 +15,11 @@ A connection is the set of informations needed to communicate with the SonarQube
 
 ## Configure a connection to a SonarQube server
 
-1. Open the connection wizard, TODO
+1. Open IntelliJ settings, find the SonarLint entry, and click on the `+` to open the connection wizard:
+[[images/connected/global_settings_add_connection.png|alt=New Connection]]
 
-2. Select _SonarQube_ and click on the _Next_ button:
+
+2. Enter a name for this connection, select _SonarQube_ and click on the _Next_ button:
 
 TODO
 
