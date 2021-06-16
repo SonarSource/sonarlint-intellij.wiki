@@ -20,6 +20,7 @@ SonarSource C# analyzer is written as a Roslyn analyzer. We leverage [OmniSharp]
 ## Missing features, known limitations
 
 * non default rules activation
+* non default rules parameters
 * support of .NET Framework projects on MacOSX/Linux may not work
 > This project targets .NET version that requires reference assemblies that do not ship with OmniSharp out of the box (e.g. .NET Framework). The most common solution is to make sure Mono is installed on your machine (https://mono-project.com/download/) and that OmniSharp is started with that Mono installation (e.g. "omnisharp.useGlobalMono":"always" in C# Extension for VS Code).
 * no VB.NET support
