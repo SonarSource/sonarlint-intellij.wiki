@@ -46,7 +46,7 @@ A connection is the set of informations needed to communicate with the SonarQube
 
 # Configure project binding
 
-Creating a connection ensures IntelliJ is able to communicate with the server. You now need to bind this connection to a project.
+Once the connection is established, you can use it to bind your IDE project to a SonarQube/SonarCloud project.
 
 1. Open IntelliJ settings, find the Tools > SonarLint > Project Settings entry:
 
@@ -64,7 +64,7 @@ This is often used for example to group together the back-end and the front-end 
 As those components might be analyzed separately, SonarLint lets users bind modules to different projects.
 
 1. In the IntelliJ settings, find the Tools > SonarLint > Project Settings entry
-2. Make sure a binding is configured at project level (see previous section)
+2. Make sure a binding is configured at project level (see previous section). Note: this will be the default binding for all modules that have no overridden binding.
 3. In the 'Override binding per module' section, click on the `+` sign and choose the module
 
    ![Project Settings Configure Module Binding](images/connected/project_settings_configure_module_binding.png "Project Settings Configure Module Binding")
