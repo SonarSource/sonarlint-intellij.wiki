@@ -57,6 +57,18 @@ Creating a connection ensures IntelliJ is able to communicate with the server. Y
 
    ![Project Settings Configure Binding](images/connected/project_settings_configure_binding.png "Project Settings Configure Binding")
 
+## Override binding for modules
+
+In IntelliJ additional modules can be imported into a project, e.g. via the 'Project Structure' menu.
+This is often used for example to group together the back-end and the front-end parts of an application into the same project.
+As those components might be analyzed separately, SonarLint lets users bind modules to different projects.
+
+1. In the IntelliJ settings, find the Tools > SonarLint > Project Settings entry
+2. Make sure a binding is configured at project level (see previous section)
+3. In the 'Override binding per module' section, click on the `+` sign and choose the module
+
+   ![Project Settings Configure Module Binding](images/connected/project_settings_configure_module_binding.png "Project Settings Configure Module Binding")
+
 # Connect to HTTPS server
 
 TODO
