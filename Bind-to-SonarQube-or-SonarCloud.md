@@ -6,6 +6,7 @@ Features when using connected mode:
 * reuse some settings defined on the server (rule exclusions, analyzer parameters, ...)
 * automatically suppress issues that are marked as _Won’t Fix_ or _False Positive_ on the server
 * review a Security Hotspot by clicking on the 'Open in IDE' button on SonarQube
+* display taint vulnerabilities that have been found on the server (there is currently no local detection of those advanced issues)
 * use the same analyzers as the server, assuming they are supported in SonarLint (exception for C# and C/C++ analyzers where SonarLint keep using its embedded version)
 
 Note: connected mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
