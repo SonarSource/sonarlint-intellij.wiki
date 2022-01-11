@@ -2,11 +2,11 @@
 You can connect SonarLint to SonarQube >= 6.7 or SonarCloud to aim at having consistent issues reported on both sides.
 
 Features when using connected mode:
-* use the same analyzers as the server, assuming they are supported in SonarLint
 * use the same quality profile (same rules activation, parameters, severity, ...)
 * reuse some settings defined on the server (rule exclusions, analyzer parameters, ...)
 * automatically suppress issues that are marked as _Won’t Fix_ or _False Positive_ on the server
 * review a Security Hotspot by clicking on the 'Open in IDE' button on SonarQube
+* use the same analyzers as the server, assuming they are supported in SonarLint (exception for C# and C/C++ analyzers where SonarLint keep using its embedded version)
 
 Note: connected mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
