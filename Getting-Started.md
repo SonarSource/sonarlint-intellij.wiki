@@ -38,7 +38,7 @@ SonarLint for IntelliJ provides out of the box support for the following languag
 * HTML
 * XML
 
-More languages can be supported by [binding your project to SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud.md)
+More languages can be supported by [binding your project to SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud)
 
 # First taste of SonarLint
 
