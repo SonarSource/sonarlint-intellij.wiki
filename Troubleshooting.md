@@ -7,6 +7,8 @@
 
    ![Logs](images/logs.png "Logs")
 
+3. Find the logs in the `Log` tab of the tool window.
+
 ## I have configured some SonarScanner properties. Are they applied to SonarLint?
 
 No. Scanner properties you may have defined in `sonar-project.properties`, `pom.xml`, ... (like `sonar.sources`, `sonar.projectBasedir`, ...) only make sense in command line SonarScanner context.
