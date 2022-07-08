@@ -28,7 +28,7 @@ We aim at making SonarLint easy to use, and smart enough to avoid manual configu
 | `sonar.cs.internal.useNet6`  | `true`  | Use the modern Net 6 build of OmniSharp. If you are working with a Mono solution on Linux/Unix, or with an old NET Framework solution on Windows (< 4), set it to `false` |
 | `sonar.cs.internal.loadProjectsOnDemand`  | `false`  | By default the all projects of the solution will be loaded. This ensure maximum rules accuracy. For very big solutions that take too long to load, change this to `true`. |
 | `sonar.cs.internal.startupTimeout`  | `60`  | Maximum waiting time (in seconds) for OmniSharp to start |
-| `sonar.cs.internal.loadProjectsTimeout`  | `60`  | Maximum waiting time (in seconds) for OmniSharp to load all projects (only relevant if `sonar.cs.internal.loadProjectsOnDemand` is `false` |
+| `sonar.cs.internal.loadProjectsTimeout`  | `60`  | Maximum waiting time (in seconds) for OmniSharp to load all projects (not relevant if `sonar.cs.internal.loadProjectsOnDemand` is set to `true`) |
 
 To define those properties, go to SonarLint Project Settings:
 
