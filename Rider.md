@@ -23,12 +23,16 @@ SonarSource C# analyzer is written as a Roslyn analyzer. We leverage [OmniSharp]
 ## Advanced configuration
 
 We aim at making SonarLint easy to use, and smart enough to avoid manual configuration. Unfortunately, we are not there yet for Rider. So here are a few properties you can set to tune embedded OmniSharp behavior:
-| Property  | Default value | Description |
+| Analysis Property  | Default value | Description |
 | ------------- | ------------- | ------------- |
 | `sonar.cs.internal.useNet6`  | `true`  | Use the modern Net 6 build of OmniSharp. If you are working with a Mono solution on Linux/Unix, or with an old NET Framework solution on Windows (< 4), set it to `false` |
 | `sonar.cs.internal.loadProjectsOnDemand`  | `false`  | By default the all projects of the solution will be loaded. This ensure maximum rules accuracy. For very big solutions that take too long to load, change this to `true`. |
 | `sonar.cs.internal.startupTimeout`  | `60`  | Maximum waiting time (in seconds) for OmniSharp to start |
 | `sonar.cs.internal.loadProjectsTimeout`  | `60`  | Maximum waiting time (in seconds) for OmniSharp to load all projects (only relevant if `sonar.cs.internal.loadProjectsOnDemand` is `false` |
+
+To define those properties, go to SonarLint Project Settings:
+
+![Analysis Properties](images/rider/project_settings_analysis_props.png "Analysis Properties")
 
 ## Reporting issues
 
