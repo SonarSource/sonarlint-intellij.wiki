@@ -6,8 +6,7 @@ SonarSource C# analyzer is written as a Roslyn analyzer. We leverage [OmniSharp]
 
 ## Supported Features
 
-* 3 major OSes: Windows x64, Linux x64, MacOSX
-* Loading of C# projects type supported by VSCode C# (.NET Core, .NET Framework, Unity, ...)
+* Loading of C# projects type supported by VSCode C# (.NET Core, .NET Framework, Unity, ...) (but manual configuration may be required, see `sonar.cs.internal.useNet6` below)
 * Analyze on the fly
 * Analyze the entire solution (may be slow, as files are analyzed one at a time)
 * Display of rules descriptions
@@ -15,10 +14,11 @@ SonarSource C# analyzer is written as a Roslyn analyzer. We leverage [OmniSharp]
 
 ## Missing features, known limitations
 
+* we can't automatically determine the OmniSharp flavor to use for your project. You have to manually set `sonar.cs.internal.useNet6` to `false` for legacy or Mono projects (see [Advanced Configuration](#advanced-configuration)).
 * no VB.NET support (let us know if you are interested)
 * big solutions can take a lot of time to load/consume a lot of resources (see [Advanced Configuration](#advanced-configuration) section)
 * if you have a `~/.omnisharp/omnisharp.json` configuration file, it will conflict with SonarLint. Please remove it.
-* solutions mixing "new" and "old" projects are unsupported. Depending on the value of `sonar.cs.internal.useNet6` (see [Advanced Configuration](#advanced-configuration)), only supported projects will be loaded and have issues reported
+* solutions mixing "new" and "legacy" projects are partially supported. Depending on the value of `sonar.cs.internal.useNet6` (see [Advanced Configuration](#advanced-configuration)), only the supported projects will be loaded and have issues reported
 
 ## Advanced configuration
 
