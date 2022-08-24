@@ -10,15 +10,15 @@ SonarSource C# analyzer is written as a Roslyn analyzer. We leverage [OmniSharp]
 * Analyze on the fly
 * Analyze the entire solution (may be slow, as files are analyzed one at a time)
 * Display of rules descriptions
-* Setting up connected mode
+* Setting up Connected Mode
 
 ## Missing features, known limitations
 
-* we can't automatically determine the OmniSharp flavor to use for your project. You have to manually set `sonar.cs.internal.useNet6` to `false` for legacy or Mono projects (see [Advanced Configuration](#advanced-configuration)).
-* no VB.NET support (let us know if you are interested)
-* big solutions can take a lot of time to load/consume a lot of resources (see [Advanced Configuration](#advanced-configuration) section)
-* if you have a `~/.omnisharp/omnisharp.json` configuration file, it will conflict with SonarLint. Please remove it.
-* solutions mixing "new" and "legacy" projects are partially supported. Depending on the value of `sonar.cs.internal.useNet6` (see [Advanced Configuration](#advanced-configuration)), only the supported projects will be loaded and have issues reported
+* We can't automatically determine the OmniSharp flavor to use for your project. You have to manually set `sonar.cs.internal.useNet6` to `false` for legacy or Mono projects (see [Advanced Configuration](#advanced-configuration)).
+* No VB.NET support (let us know if you are interested)
+* Big solutions can take a lot of time to load/consume a lot of resources (see [Advanced Configuration](#advanced-configuration) section)
+* If you have a `~/.omnisharp/omnisharp.json` configuration file, it will conflict with SonarLint. Please remove it.
+* Solutions mixing "new" and "legacy" projects are partially supported. Depending on the value of `sonar.cs.internal.useNet6` (see [Advanced Configuration](#advanced-configuration)), only the supported projects will be loaded and have issues reported
 
 ## Advanced configuration
 
@@ -30,14 +30,14 @@ We aim at making SonarLint easy to use, and smart enough to avoid manual configu
 | `sonar.cs.internal.startupTimeout`  | `60`  | Maximum waiting time (in seconds) for OmniSharp to start |
 | `sonar.cs.internal.loadProjectsTimeout`  | `60`  | Maximum waiting time (in seconds) for OmniSharp to load all projects (not relevant if `sonar.cs.internal.loadProjectsOnDemand` is set to `true`) |
 
-To define those properties, go to SonarLint Project Settings:
+To define those properties, go to **SonarLint Project Settings**:
 
 ![Analysis Properties](images/rider/project_settings_analysis_props.png "Analysis Properties")
 
 ## Reporting issues
 
-We are interested by your [feedback](https://community.sonarsource.com/c/sl/fault/6). In case of issue, please share:
-* your version of Rider
-* your project/solution target and type (.NET Core, .NET Framework, ASP, Unity, ...)
-* the version of SonarLint you installed
-* SonarLint + OmniSharp logs: in the SonarLint console, you have to [enable verbose/analysis logs](Troubleshooting)
+We are interested in your [feedback](https://community.sonarsource.com/c/sl/fault/6). In case of an issue, please share:
+* Your version of Rider:
+* Your project/solution target and type (.NET Core, .NET Framework, ASP, Unity, ...):
+* The version of SonarLint you installed:
+* SonarLint + OmniSharp logs: in the SonarLint console, you have to [enable verbose/analysis logs](Troubleshooting):
