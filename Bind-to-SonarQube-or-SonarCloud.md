@@ -15,11 +15,11 @@ Note: Connected Mode does not push issues to the server. Rather, its purpose is 
 
 A connection provides the set of information needed to communicate with the SonarQube server or SonarCloud (URL, credentials, ...).
 
-1. Open IntelliJ settings, find the Tools > SonarLint entry, and click on the `+` button to open the connection wizard:
+1. Open IntelliJ settings, find the **Tools > SonarLint** entry, and select `+` to open the connection wizard:
 
    ![New Connection](images/connected/global_settings_add_connection.png "New Connection")
 
-2. Enter a name for this connection, select _SonarCloud_ or _SonarQube_. For the latter you will need to enter the server URL:
+2. Enter a name for this connection, select **SonarCloud** or **SonarQube**. For the latter, you will need to enter the server URL:
 
    ![New Connection Target Server](images/connected/new_connection_target_server.png "New Connection Target Server")
 
@@ -37,7 +37,7 @@ A connection provides the set of information needed to communicate with the Sona
 
    ![New Connection Notifications](images/connected/new_connection_notifications.png "New Connection Notifications")
 
-6. Validate the connection creation by clicking **Finish** at the end of the wizard:
+6. Validate the connection creation by selecting **Finish** at the end of the wizard:
 
    ![New Connection Finish](images/connected/new_connection_finish.png "New Connection Finish")
 
