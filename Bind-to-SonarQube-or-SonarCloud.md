@@ -1,7 +1,7 @@
 # Overview
 You can connect SonarLint to SonarQube >= 7.9 or SonarCloud to aim at having consistent issues reported on both sides.
 
-Features when using connected mode:
+Features when using Connected Mode:
 * use the same quality profile (same rules activation, parameters, severity, ...)
 * reuse some settings defined on the server (rule exclusions, analyzer parameters, ...)
 * automatically suppress issues that are marked as _Won’t Fix_ or _False Positive_ on the server
@@ -9,11 +9,11 @@ Features when using connected mode:
 * display taint vulnerabilities that have been found on the server (there is currently no local detection of those advanced issues)
 * use the same analyzers as the server, assuming they are supported in SonarLint (exception for C# and C/C++ analyzers where SonarLint keep using its embedded version)
 
-Note: connected mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
+Note: Connected Mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
 # Configure a connection
 
-A connection is the set of informations needed to communicate with the SonarQube server or SonarCloud (URL, credentials, ...).
+A connection provides the set of information needed to communicate with the SonarQube server or SonarCloud (URL, credentials, ...).
 
 1. Open IntelliJ settings, find the Tools > SonarLint entry, and click on the `+` button to open the connection wizard:
 
@@ -24,7 +24,7 @@ A connection is the set of informations needed to communicate with the SonarQube
    ![New Connection Target Server](images/connected/new_connection_target_server.png "New Connection Target Server")
 
 3. Choose the authentication method:
-* Token: generate a token on [SonarQube](https://docs.sonarqube.org/latest/user-guide/user-token/) or [SonarCloud](https://sonarcloud.io/documentation/user-guide/user-token/), to be used by SonarLint as authentication method. This is the preferred way to avoid the risk to compromise your username/password.
+* Token: generate a token on [SonarQube](https://docs.sonarqube.org/latest/user-guide/user-token/) or [SonarCloud](https://sonarcloud.io/documentation/user-guide/user-token/) for SonarLint to use as an authentication method. This is the preferred way to avoid the compromise of your username/password.
 * Username + Password: this method can be used for a _SonarQube_ connection *only*. It lets you use your credentials directly (not recommended)
 
    ![New Connection Authentication](images/connected/new_connection_server_authentication.png "New Connection Authentication")
@@ -33,15 +33,15 @@ A connection is the set of informations needed to communicate with the SonarQube
 
    ![New Connection SonarCloud Organization](images/connected/new_connection_sonarcloud_organization.png "New Connection SonarCloud Organization")
 
-5. SonarQube and SonarCloud can push notifications to developers. You can decide to register to such notifications:
+5. SonarQube and SonarCloud can push notifications to developers. You can decide whether or not to subscribe:
 
    ![New Connection Notifications](images/connected/new_connection_notifications.png "New Connection Notifications")
 
-6. Validate the connection creation by clicking _Finish_ at the end of the wizard:
+6. Validate the connection creation by clicking **Finish** at the end of the wizard:
 
    ![New Connection Finish](images/connected/new_connection_finish.png "New Connection Finish")
 
-7. Save the connection in global settings by clicking _OK_:
+7. Save the connection in global settings by clicking **OK**:
 
    ![Global Settings Save](images/connected/global_settings_save.png "Global Settings Save")
 
@@ -49,12 +49,12 @@ A connection is the set of informations needed to communicate with the SonarQube
 
 Once the connection is established, you can use it to bind your IDE project to a SonarQube/SonarCloud project.
 
-1. Open IntelliJ settings, find the Tools > SonarLint > Project Settings entry:
+1. Open IntelliJ settings, find the **Tools > SonarLint > Project Settings** entry:
 
    ![Project Settings Binding Panel](images/connected/project_settings_binding_panel.png "Project Settings Binding Panel")
 
-2. Tick the _Bind project to SonarQube/SonarCloud_ checkbox and select the previously created connection name in the dropdown list
-3. Enter the project key as it is configured on SonarQube/SonarCloud. You can also select it by using _Search in list..._:
+2. Select **Bind project to SonarQube/SonarCloud** and choose the previously created connection name in the dropdown list
+3. Enter the project key as it is configured on SonarQube/SonarCloud. You can also select it by using **Search in list...**:
 
    ![Project Settings Configure Binding](images/connected/project_settings_configure_binding.png "Project Settings Configure Binding")
 
@@ -64,8 +64,8 @@ In IntelliJ additional modules can be imported into a project, e.g. via the 'Pro
 This is often used for example to group together the back-end and the front-end parts of an application into the same project.
 As those components might be analyzed separately, SonarLint lets users bind modules to different projects.
 
-1. In the IntelliJ settings, find the Tools > SonarLint > Project Settings entry
-2. Make sure a binding is configured at project level (see previous section). Note: this will be the default binding for all modules that have no overridden binding.
+1. In the IntelliJ settings, find the **Tools > SonarLint > Project Settings** entry
+2. Make sure a binding is configured at the project level (see the previous section). Note: this will be the default binding for all modules that have no overridden binding.
 3. In the 'Override binding per module' section, click on the `+` sign and choose the module
 
    ![Project Settings Configure Module Binding](images/connected/project_settings_configure_module_binding.png "Project Settings Configure Module Binding")
@@ -76,29 +76,29 @@ TODO
 
 # Troubleshooting
 
-## I use connected mode but I observe different analysis results between SonarQube/SonarCloud and SonarLint
+## I use Connected Mode but I observe different analysis results between SonarQube/SonarCloud and SonarLint
 
 This can have different causes:
 
-1. Third party analyzers are not executed in _SonarLint_
+1. Third-party analyzers are not executed in _SonarLint_
 
-   Some issues may be reported in _SonarQube_ by a plugin leveraging a third party analyzer (PMD, Checkstyle, ESLint, PyLint, …). SonarLint will only run [rules from SonarSource analyzers](https://rules.sonarsource.com/) including [custom rules extending SonarSource analyzers](https://docs.sonarqube.org/latest/extend/adding-coding-rules/). Third party analyzers usually have their own IDE integration, so we have no plan to run them in SonarLint.
+   Some issues may be reported in _SonarQube_ by a plugin leveraging a third-party analyzer (PMD, Checkstyle, ESLint, PyLint, …). SonarLint will only run [rules from SonarSource analyzers](https://rules.sonarsource.com/) including [custom rules extending SonarSource analyzers](https://docs.sonarqube.org/latest/extend/adding-coding-rules/). Third-party analyzers usually have their own IDE integration, so we have no plan to run them in SonarLint.
 
 2. SonarSource rules usually don’t report issues on test files
 
-    Each SonarLint flavor has its own way of detecting which file is considered as a test source (like unit test). Most rules are not executed on test sources. See IDE specific section to know how SonarLint decides if a file is production or test code.
+    Each SonarLint flavor has its own way of detecting which file is considered a test source (like a unit test). Most rules are not executed on test sources. See the IDE's specific section to know how SonarLint decides whether a file is _production code_ or _test code_.
 
 3. “Second level” issues are not reported in SonarLint (rule keys starting by `common-xxx`)
 
-    Issues depending on computation of code coverage or duplications are not reported by SonarLint. They are not compatible with “on the fly” analysis. Finding duplications requires to analyze the entire project (including sibling modules). Collecting coverage requires to execute all tests with proper coverage engine configuration. This is currently outside SonarLint scope.
+    Issues that depend on the computation of code coverage or duplications are not reported by SonarLint. They are not compatible with “on the fly” analysis. Finding duplications requires the scanner to analyze the entire project (including sibling modules). Collecting coverage requires that all tests be executed with proper coverage engine configuration. This is currently outside the scope of SonarLint.
 
 4. [Security Hotspots](https://docs.sonarqube.org/latest/user-guide/security-hotspots/) are not reported in SonarLint 
 
-   They are not issues that can immediately be fixed. They require to follow a review process that is implemented on SonarQube / SonarCloud side.
+   They are not issues that can immediately be fixed. Security Hotspots follow a review process that is implemented on SonarQube / SonarCloud side.
 
 5. Taint vulnerabilities are not reported in SonarLint
 
-   [Vulnerabilities raised by the Taint Analyzer (SQL Injection, ...)](https://docs.sonarqube.org/latest/analysis/security_configuration/) are issues detected in SonarQube commercial editions that are also not detected by SonarLint (rule key starting by `javasecurity`, `phpsecurity` or `roslyn.sonaranalyzer.security.cs`). Running tainted analysis in the IDE is currently not practical mainly for performance reason.
+   [Vulnerabilities raised by the Taint Analyzer (SQL Injection, ...)](https://docs.sonarqube.org/latest/analysis/security_configuration/) are issues detected in SonarQube commercial editions that are also not detected by SonarLint (rule keys starting with `javasecurity`, `phpsecurity` or `roslyn.sonaranalyzer.security.cs`). Running tainted analysis in the IDE is currently not practical mainly for performance reason.
 
 ## Proxy issues
 
