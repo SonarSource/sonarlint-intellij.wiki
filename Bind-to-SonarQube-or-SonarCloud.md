@@ -24,7 +24,7 @@ A connection provides the set of information needed to communicate with the Sona
    ![New Connection Target Server](images/connected/new_connection_target_server.png "New Connection Target Server")
 
 3. Choose the authentication method:
-* Token: generate a token on [SonarQube](https://docs.sonarqube.org/latest/user-guide/user-token/) or [SonarCloud](https://sonarcloud.io/documentation/user-guide/user-token/) for SonarLint to use as an authentication method. This is the preferred way to avoid the compromise of your username/password.
+* Token: generate a user token on [SonarQube](https://docs.sonarqube.org/latest/user-guide/user-token/) or [SonarCloud](https://sonarcloud.io/documentation/user-guide/user-token/) for SonarLint to use as an authentication method. This is the preferred way to avoid the compromise of your username/password.
 * Username + Password: this method can be used for a _SonarQube_ connection *only*. It lets you use your credentials directly (not recommended)
 
    ![New Connection Authentication](images/connected/new_connection_server_authentication.png "New Connection Authentication")
