@@ -9,6 +9,13 @@
 
 3. Find the logs in the `Log` tab of the tool window.
 
+## How to access thread dumps?
+
+In some cases it can be useful for debug purposes to extract thread dumps from the running instance of IntelliJ. It might help us investigate UI freeze issues or threading problems.
+[This article](https://intellij-support.jetbrains.com/hc/en-us/articles/206544899-Getting-a-thread-dump-when-IDE-hangs-and-doesn-t-respond) from JetBrains can help you find or generate those dumps.
+
+Another alternative, if the UI is still reactive, is to click on `Help > Collect Logs and Diagnostic Data`. This will create a `.zip` file, containing one or several `threadDumps-XXX` folders. In one of them you should find one `.txt` file with the current date and time.
+
 ## I have configured some SonarScanner properties. Are they applied to SonarLint?
 
 No. Scanner properties you may have defined in `sonar-project.properties`, `pom.xml`, ... (like `sonar.sources`, `sonar.projectBasedir`, ...) only make sense in the command line SonarScanner context.
