@@ -2,25 +2,24 @@
 
 ## How to get SonarLint for IntelliJ logs?
 
-1. Open the _SonarLint_ tool window (`View` > `Tool Windows` > `SonarLint`).
-2. Enable `Verbose output` and `Analysis logs` options in the tool window settings.
+1. Open the SonarLint tool window: **View** > **Tool Windows** > **SonarLint**.
+2. Enable the **Verbose output** and **Analysis logs** options in the tool window settings.
 
    ![Logs](images/logs.png "Logs")
 
-3. Find the logs in the `Log` tab of the tool window.
+3. Find the logs in the **Log** tab of the tool window.
 
 ## How to access thread dumps?
 
-In some cases it can be useful for debug purposes to extract thread dumps from the running instance of IntelliJ. It might help us investigate UI freeze issues or threading problems.
-[This article](https://intellij-support.jetbrains.com/hc/en-us/articles/206544899-Getting-a-thread-dump-when-IDE-hangs-and-doesn-t-respond) from JetBrains can help you find or generate those dumps.
+In some cases, it can be useful to extract thread dumps from the running instance of IntelliJ for debugging; thread dumps often help us investigate UI freeze issues or threading problems. [This article](https://intellij-support.jetbrains.com/hc/en-us/articles/206544899-Getting-a-thread-dump-when-IDE-hangs-and-doesn-t-respond) from JetBrains will help you find or generate those dumps.
 
-Another alternative, if the UI is still reactive, is to click on `Help > Collect Logs and Diagnostic Data`. This will create a `.zip` file, containing one or several `threadDumps-XXX` folders. In one of them you should find one `.txt` file with the current date and time.
+If the UI is still reactive, you have another alternative: select **Help** > **Collect Logs and Diagnostic Data** to create a .zip file containing one or several `threadDumps-XXX` folders. In these folders, you should find one .txt file with the current date and time that will contain the logs.
 
 ## I have configured some SonarScanner properties. Are they applied to SonarLint?
 
-No. Scanner properties you may have defined in `sonar-project.properties`, `pom.xml`, ... (like `sonar.sources`, `sonar.projectBasedir`, ...) only make sense in the command line SonarScanner context.
-SonarLint tries to use IDE metadata to avoid other configurations. 
-If you want to share some configuration between SonarScanners and SonarLint, like exclusions or some analyzer properties, it is best to use Connected Mode and set the configuration in the SonarQube or SonarCloud UI.
+No. Scanner properties you may have defined in the `sonar-project.properties` or `pom.xml` files (for example `sonar.sources` or `sonar.projectBasedir`) only make sense when modifying the SonarScanner in the command line. SonarLint tries to use IDE metadata to avoid other configurations. 
+
+If you want to share some configuration between SonarScanners and SonarLint, like exclusions, or some analyzer properties, the best way is to use Connected Mode and set the configuration in the SonarQube or SonarCloud UI
 
 ## How to ask for help?
 
