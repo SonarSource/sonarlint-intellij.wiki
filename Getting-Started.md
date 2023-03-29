@@ -18,7 +18,7 @@ You can now enjoy SonarLint!
 
 In case you want to install SonarLint offline, you need to first get access to the plugin zip file.
 
-You can download official versions on the marketplace, or sometimes an ad-hoc version can be built mainly for debugging purposes when a user reports a bug on our community forum.
+You can download official versions on the marketplace from [this page](https://plugins.jetbrains.com/plugin/7973-sonarlint/versions). Sometimes an ad-hoc version can be built mainly for debugging purposes when a user reports a bug on our community forum.
 
 To install the zip, you can go to `File` > `Settings` > `Plugins`, click on the wheel at the right, then `Install Plugin from Disk...`
 
