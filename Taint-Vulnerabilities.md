@@ -9,7 +9,7 @@ Nevertheless, it is possible for a project to display within the IDE vulnerabili
 
 * You need to bind to SonarCloud or SonarQube Developer Edition (or higher) 8.6+
 * For this feature to be valuable, your project needs to be analyzed frequently (ideally by your CI server when pushing new code)
-* Only issues detected on the main branch will be displayed in the IDE
+* Only issues detected on the current branch will be displayed in the IDE
 * Only issues detected on open files will be displayed in the IDE
 
 # How to display taint vulnerabilities in IntelliJ
