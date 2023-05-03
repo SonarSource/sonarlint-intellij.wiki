@@ -27,18 +27,32 @@ To install the zip, you can go to `File` > `Settings` > `Plugins`, click on the 
 
 # Supported languages
 
-SonarLint for IntelliJ provides out of the box support for the following languages:
+| Language | Description | IntelliJ IDEA & Android Studio | CLion | Rider | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| C# |  |  | ✅ |  |  |
+| C/C++ |  | ✅ |  |  |  |
+| CSS | ✅ |  |  | ✅ | ✅ |
+| Go |  |  |  |  | ✅ (GoLand) |
+| HTML | ✅ |  |  | ✅ | ✅ |
+| Java | ✅ |  |  |  |  |
+| JavaScript | ✅ |  |  | ✅ | ✅ |
+| Kotlin | ✅ |  |  |  | ✅ |
+| PHP | ✅ |  |  |  | ✅ |
+| Python | ✅ |  |  |  | ✅ |
+| Ruby | ✅ |  |  |  | ✅ |
+| TypeScript | ✅ |  |  | ✅ | ✅ |
+| XML | ✅ |  |  |  | ✅ |
 
-* Java
-* JavaScript/TypeScript
-* Kotlin
-* PHP
-* Python
-* Ruby
-* HTML
-* XML
+In addition, SonarLint for IntelliJ supports the IaC domains for: 
+- [Cloud formation](https://rules.sonarsource.com/cloudformation)
+- [Docker](https://rules.sonarsource.com/docker)
+- [Kubernetes](https://rules.sonarsource.com/kubernetes)
+- [Terraform](https://rules.sonarsource.com/terraform)
 
-More languages can be supported by [binding your project to SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud)
+You can unlock Scala and Swift when using [Connected Mode with SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud).
+
+For more details about languages and new features under consideration for the JetBrains family IDEs, you can refer to the [SonarLint roadmap](https://portal.productboard.com/sonarsource/4-sonarlint/tabs/8-under-consideration) where we list all of our coming soon and newly released features.
+
 
 # First taste of SonarLint
 
@@ -71,6 +85,12 @@ class MyClass {
 
 If you open this Java file within the editor, you should see SonarLint reporting the issue by highlighting the text range.
 
-You can hover on the highlight to get a short description of the issue.
+You can hover on the highlight to get a short description of the issue. Clicking on the lightbulb that appears in the left margin will reveal a tooltip containing one or more options, including the option to open a detailed Sonar Rule Description.
 
-If you want to read a more detailed explanation of the issue, we provide context actions. One of them will open the detailed rule description.
+# Sonar Rule Descriptions
+
+Simply select an issue in the SonarLint view or choose SonarLint: Show rule description from the tooltip to open the Rule tab. Here you will find a brief explanation of the rule as well as Noncompliant and Compliant code samples.
+
+![Rule Description Window](images/getting-started/non_and_compliant_diff_example.png "Rule descriptions")
+
+SonarLint for IntelliJ supports syntax highlighting. In addition, users are able to visualize a diff view for the non & compliant code sample which should help you fix your issue. Note that diff highlighting is only available for rules descriptions migrated to the [new format](https://community.sonarsource.com/t/sonarlint-for-intellij-7-3-better-help-for-taint-vulnerabilities-support-front-end-languages/79312), and we're progressively migrating all existing rules to the new format.
