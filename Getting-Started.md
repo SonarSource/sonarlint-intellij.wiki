@@ -27,27 +27,30 @@ To install the zip, you can go to `File` > `Settings` > `Plugins`, click on the 
 
 # Supported languages
 
-| Language | Description | IntelliJ IDEA & Android Studio | CLion | Rider | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| C# |  |  | ✅ |  |  |
-| C/C++ |  | ✅ |  |  |  |
-| CSS | ✅ |  |  | ✅ | ✅ |
-| Go |  |  |  |  | ✅ (GoLand) |
-| HTML | ✅ |  |  | ✅ | ✅ |
-| Java | ✅ |  |  |  |  |
-| JavaScript | ✅ |  |  | ✅ | ✅ |
-| Kotlin | ✅ |  |  |  | ✅ |
-| PHP | ✅ |  |  |  | ✅ |
-| Python | ✅ |  |  |  | ✅ |
-| Ruby | ✅ |  |  |  | ✅ |
-| TypeScript | ✅ |  |  | ✅ | ✅ |
-| XML | ✅ |  |  |  | ✅ |
+| Language &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
+| :-------- | :-----: | :-----: | :-----: | :-----: |
+| [C#](https://rules.sonarsource.com/csharp) |  |  | ✅ |  |
+| [C++](https://rules.sonarsource.com/cpp) |  | ✅ |  |  |
+| [CSS](https://rules.sonarsource.com/css) | ✅ |  | ✅ | ✅ |
+| [Go](https://rules.sonarsource.com/go) |  |  |  | ✅ (GoLand) |
+| [HTML](https://rules.sonarsource.com/html) | ✅ |  | ✅ | ✅ |
+| [Java](https://rules.sonarsource.com/java) | ✅ |  |  |  |
+| [JavaScript](https://rules.sonarsource.com/javascript) | ✅ |  | ✅ | ✅ |
+| [Kotlin](https://rules.sonarsource.com/kotlin) | ✅ |  |  | ✅ |
+| [PHP](https://rules.sonarsource.com/php) | ✅ |  |  | ✅ |
+| [Python](https://rules.sonarsource.com/python) | ✅ |  |  | ✅ |
+| [Ruby](https://rules.sonarsource.com/ruby) | ✅ |  |  | ✅ |
+| [TypeScript](https://rules.sonarsource.com/typescript) | ✅ |  | ✅ | ✅ |
+| [XML](https://rules.sonarsource.com/xml) | ✅ |  |  | ✅ |
 
 In addition, SonarLint for IntelliJ supports the IaC domains for: 
-- [Cloud formation](https://rules.sonarsource.com/cloudformation)
-- [Docker](https://rules.sonarsource.com/docker)
-- [Kubernetes](https://rules.sonarsource.com/kubernetes)
-- [Terraform](https://rules.sonarsource.com/terraform)
+
+| Language  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
+| :-------- | :---: | :---: | :---: | :---: |
+| [Cloud formation](https://rules.sonarsource.com/cloudformation)| ✅ |  |  |
+| [Docker](https://rules.sonarsource.com/docker) | ✅ |  |  |
+| [Kubernetes](https://rules.sonarsource.com/kubernetes)| ✅ |  |  |
+| [Terraform](https://rules.sonarsource.com/terraform) | ✅ |  |  |
 
 You can unlock Scala and Swift when using [Connected Mode with SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud).
 
