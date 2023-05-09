@@ -47,10 +47,10 @@ In addition, SonarLint for IntelliJ supports the IaC domains for:
 
 | Language  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
 | :-------- | :---: | :---: | :---: | :---: |
-| [Cloud formation](https://rules.sonarsource.com/cloudformation)| ✅ |  | ✅ |
-| [Docker](https://rules.sonarsource.com/docker) | ✅ |  | ✅ |
-| [Kubernetes](https://rules.sonarsource.com/kubernetes)| ✅ |  | ✅ |
-| [Terraform](https://rules.sonarsource.com/terraform) | ✅ |  | ✅ |
+| [Cloud formation](https://rules.sonarsource.com/cloudformation)| ✅ |  |  | ✅ |
+| [Docker](https://rules.sonarsource.com/docker) | ✅ |  |  | ✅ |
+| [Kubernetes](https://rules.sonarsource.com/kubernetes)| ✅ |  |  | ✅ |
+| [Terraform](https://rules.sonarsource.com/terraform) | ✅ |  |  | ✅ |
 
 You can unlock Scala and Swift when using [Connected Mode with SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud).
 
