@@ -18,12 +18,12 @@ With SonarLint for IntelliJ, it is possible to analyze and detect security hotsp
 - Select the **Analyze VCS Changed Files** icon to analyze files changed since the last commit.
 - Right-click on a selection of files in the explorer window and select **SonarLint** > **Analyze with SonarLint** to populate issues in the **Report** tab for review. In the **Report** tab, security hotspots are displayed separately from regular issues and are grouped by file.
 
-<img src='images/security-hotspots/intellij-security-hotspots-report-tab.png' alt='Hotspots in the Reports tab' width='500'/>
+<img src='images/security-hotspots/intellij-security-hotspots-report-tab.png' alt='Hotspots in the Reports tab' />
 
 
 ## Investigating hotspots
 
-<img src='images/security-hotspots/intellij-new-and-matching-security-hotspots.png' alt='New and matching hotspots' width='500'/>
+<img src='images/security-hotspots/intellij-new-and-matching-security-hotspots.png' alt='New and matching hotspots' />
 
 ### New hotspots 
 New security hotspots are those not yet detected by a SonarQube or SonarCloud analysis and have only one hotspot icon that identifies its review priority. These hotspots can be fixed by modifying the code or submitting your code to trigger a new analysis on the server-side. 
