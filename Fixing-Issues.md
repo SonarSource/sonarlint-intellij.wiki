@@ -9,7 +9,7 @@ Double-click the issue in the SonarLint view window to jump to and highlight the
 
 Some issues have Sonar Quick Fixes which means that with a single click, SonarLint will automatically edit your source code to comply with the rule description; the fix might be applied on several lines in the file. While in the explorer window, type Alt+Enter, click the lightbulb in the left margin, or hover over the highlighted issue to reveal the tooltip exposing these options: 
 
-1. **Fix the issue in the code**: Cmd+↓/Ctrl+↓ or double-click the issue report to jump to the line of code in the explorer window. 
+1. **Fix the issue in the code**: Cmd / Ctrl + ↓ or double-click the issue report to jump to the line of code in the explorer window. 
 2. **Disable the rule**: Go to your **IntelliJ Settings** > **Tools** > ** SonarLint** > **Rules** and find the applicable rule per language. Some Sonar Rules are disabled by default because they overlap with the built-in IntelliJ code inspection; it doesn’t make sense to report the same issue twice. Note that when running in Connected Mode, rule configurations are fetched from the project’s quality profile and used by SonarLint, overriding any local configuration of your rule selection in the IDE.
 
 ## Fixing taint vulnerabilities
