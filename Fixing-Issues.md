@@ -14,9 +14,9 @@ Some issues have Sonar Quick Fixes which means that with a single click, SonarLi
 
 ## Fixing taint vulnerabilities
 
-Issues shown in the **Taint vulnerabilities** tab are [security-related rule](https://docs.sonarqube.org/latest/user-guide/security-rules/) issues that are only raised by SonarQube (starting with Developer Edition) and SonarCloud. Due to technical limitations, SonarLint for IntelliJ can not raise such issues on local analysis. Taint vulnerabilities will not be shown in the **Current file** or **Report** tabs of the SonarLint view window unless you are running in [Connected Mode](). 
+Issues shown in the **Taint vulnerabilities** tab are [security-related rule](https://docs.sonarqube.org/latest/user-guide/security-rules/) issues that are only raised by SonarQube (starting with Developer Edition) and SonarCloud. Due to technical limitations, SonarLint for IntelliJ can not raise such issues on local analysis. Taint vulnerabilities will not be shown in the **Current file** or **Report** tabs of the SonarLint view window unless you are running in [Connected Mode](/Bind-to-SonarQube-or-SonarCloud.md). 
 
-To investigate taint vulnerabilities when running in Connected Mode, double-click on the issue shown in the **Taint vulnerabilities** tab to open the location in the explorer (as you would with other issues). The tooltip and rule descriptions will reveal information about how to fix your issues. Please see the documentation about [Taint vulnerabilities]() for more information about working with these particular security issues_._
+To investigate taint vulnerabilities when running in Connected Mode, double-click on the issue shown in the **Taint vulnerabilities** tab to open the location in the explorer (as you would with other issues). The tooltip and rule descriptions will reveal information about how to fix your issues. Please see the documentation about [Taint vulnerabilities](/Taint-Vulnerabilities.md) for more information about working with these particular security issues.
 
 ### Understanding changes in your code
 
