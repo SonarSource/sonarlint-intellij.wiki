@@ -22,6 +22,6 @@ To investigate taint vulnerabilities when running in Connected Mode, double-clic
 
 It could be that the local code does not match with the instance on the server. For example, when you are performing modifications, your code may be different than the server code as analyzed at the time when the issue was detected. In this case, the issue in the **Taint vulnerabilities** tab has a _local code not matching_ tag, signifying that your local code is a bit different than what it is on the server: the numbered inlay will be grey. In contrast, if the local code matches the issue on the server, it will have a numbered inlay in red.
 
-![alt_text](images/fixing-issues/sl-i-location-inlay-tags.png "understand matching code")
+![Understand Matching Code](images/fixing-issues/sl-i-location-inlay-tags.png "Understand Matching Code")
 
 The solution to managing differences in code depends on your goal at the time. It could be that you are actively updating your local branch in which case you should merge your branch with the main branch and re-run an analysis. It could be that your local branch is behind the main branch, in this case, you can click the **Refresh** button in the left margin of the SonarLint view window to pull an updated report from the server.
