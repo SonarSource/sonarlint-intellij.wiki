@@ -22,6 +22,26 @@ To investigate taint vulnerabilities when running in Connected Mode, double-clic
 
 It could be that the local code does not match with the instance on the server. For example, when you are performing modifications, your code may be different than the server code as analyzed at the time when the issue was detected. In this case, the issue in the **Taint vulnerabilities** tab has a _local code not matching_ tag, signifying that your local code is a bit different than what it is on the server: the numbered inlay will be grey. In contrast, if the local code matches the issue on the server, it will have a numbered inlay in red.
 
-![Understand Matching Code](images/fixing-issues/sl-i-location-inlay-tags.png "Understand Matching Code")
+<img src='images/fixing-issues/location-inlay-tags.png' alt='Understand Matching Code' width='800'/>
 
 The solution to managing differences in code depends on your goal at the time. It could be that you are actively updating your local branch in which case you should merge your branch with the main branch and re-run an analysis. It could be that your local branch is behind the main branch, in this case, you can click the **Refresh** button in the left margin of the SonarLint view window to pull an updated report from the server.
+
+## Marking issues
+
+When using SonarLint in Connected Mode it’s possible to change the resolution of issues to reclassify them in SonarQube or SonarCloud. The requirements include: 
+
+* Binding your project to a SonarQube instance or SonarCloud using Connected mode.
+* You are granted the Administer Issues permission level by a project administrator.
+* The issue already exists and is reported by SonarQube or SonarCloud.
+
+Issues found on the server will have an additional SonarQube or SonarCloud icon in SonarLint.
+
+<img src='images/fixing-issues/marking-issues-sonarqube-icon.png' alt='Issues found in SonarQube' width='600'/>
+
+To change the resolution of an existing issue from the IDE:
+
+* Right-click on an issue in the **Current File** or **Report** views, then select **Mark as Resolved**.
+* Open the issue’s rule description in the **Rule** view window and select **Mark as Resolved**.
+* From the IntelliJ Editor, select the issue and initiate an intention action, then select **Mark as Resolved**.
+
+Once selected, you can define the issue’s resolution as **Won’t Fix** or **False Positive** and add a comment if needed. A confirmation is required to proceed and the issue status will immediately be reflected on the SonarQube or SonarCloud server.
