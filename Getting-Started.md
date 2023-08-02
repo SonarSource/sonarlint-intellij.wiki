@@ -52,7 +52,7 @@ In addition, SonarLint for IntelliJ supports the IaC domains for:
 | [Kubernetes](https://rules.sonarsource.com/kubernetes)| ✅ |  |  | ✅ |
 | [Terraform](https://rules.sonarsource.com/terraform) | ✅ |  |  | ✅ |
 
-You can unlock Scala and Swift when using [Connected Mode with SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud).
+You can unlock [Scala](https://rules.sonarsource.com/scala/), [Swift](https://rules.sonarsource.com/swift/), and [PL/SQL rules](https://rules.sonarsource.com/plsql/) when using [Connected Mode with SonarQube or SonarCloud](Bind-to-SonarQube-or-SonarCloud).
 
 For more details about languages and new features under consideration for the JetBrains family IDEs, you can refer to the [SonarLint roadmap](https://portal.productboard.com/sonarsource/4-sonarlint/tabs/8-under-consideration) where we list all of our coming soon and newly released features.
 

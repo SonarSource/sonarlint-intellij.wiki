@@ -40,8 +40,8 @@ Issues found on the server will have an additional SonarQube or SonarCloud icon 
 
 To change the resolution of an existing issue from the IDE:
 
-* Right-click on an issue in the **Current File** or **Report** views, then select **Mark as Resolved**.
-* Open the issue’s rule description in the **Rule** view window and select **Mark as Resolved**.
-* From the IntelliJ Editor, select the issue and initiate an intention action, then select **Mark as Resolved**.
+* Right-click on an issue in the **Current File** or **Report** views, then select **Mark Issue as...**.
+* Open the issue’s rule description in the **Rule** view window and select **Mark Issue as...**.
+* From the IntelliJ Editor, select the issue and initiate an intention action, then select **Mark Issue as...**.
 
 Once selected, you can define the issue’s resolution as **Won’t Fix** or **False Positive** and add a comment if needed. A confirmation is required to proceed and the issue status will immediately be reflected on the SonarQube or SonarCloud server.
