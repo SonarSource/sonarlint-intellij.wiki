@@ -7,6 +7,8 @@
 >*These GitHub wikis will no longer be updated after 09.01.2023* but no worries, we’ll keep them around for a while for those running previous versions of SonarLint for IntelliJ.
 >
 
+# Overview
+
 A security hotspot highlights a security-sensitive piece of code that the developer needs to review. Upon review, you'll either find there is no threat or you need to apply a fix to secure the code. For more information about Security Hotspots, take a look at the [SonarQube](https://docs.sonarqube.org/latest/user-guide/security-hotspots/) and [SonarCloud](https://docs.sonarcloud.io/digging-deeper/security-hotspots/) documentation.
 
 In SonarLint for IntelliJ, local detection of Security Hotspots is enabled if you are using [Connected Mode](/Bind-to-SonarQube-or-SonarCloud.md) with a project on SonarQube 9.7+ or SonarCloud.​

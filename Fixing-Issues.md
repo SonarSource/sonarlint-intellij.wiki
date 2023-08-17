@@ -7,6 +7,8 @@
 >*These GitHub wikis will no longer be updated after 09.01.2023* but no worries, we’ll keep them around for a while for those running previous versions of SonarLint for IntelliJ.
 >
 
+# Overview
+
 There are a few different ways to fix issues found by SonarLint for IntelliJ. Issues are most easily fixed by correcting the problem as it is described in the Sonar rule description but it’s not always that simple:
 
 * Check the rule description to understand what the problem is.
