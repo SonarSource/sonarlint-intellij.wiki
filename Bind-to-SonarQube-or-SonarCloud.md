@@ -1,3 +1,14 @@
+> # ⓘ **ATTN**
+>
+>The SonarLint documentation has moved! Please visit [https://docs.sonarsource.com/sonarlint/intellij/](https://docs.sonarsource.com/sonarlint/intellij/) to have a look at the new documentation website. We’ve improved the documentation as a whole, integrated the four SonarLint IDE extension docs together, and moved everything under the sonarsource.com domain to share a home with the SonarQube docs (SonarCloud to come in Q3 of 2023).
+>
+>More specifically, the content on this page now lives here: [https://docs.sonarsource.com/sonarlint/intellij/team-features/connected-mode/](https://docs.sonarsource.com/sonarlint/intellij/team-features/connected-mode/) 
+>
+>*These GitHub wikis will no longer be updated after 09.01.2023* but no worries, we’ll keep them around for a while for those running previous versions of SonarLint for IntelliJ.
+>
+>
+---
+
 # Overview
 You can connect SonarLint to SonarQube >= 7.9 or SonarCloud to aim at having consistent issues reported on both sides.
 

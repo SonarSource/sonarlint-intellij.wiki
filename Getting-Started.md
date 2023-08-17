@@ -1,3 +1,14 @@
+> # ⓘ **ATTN**
+>
+>The SonarLint documentation has moved! Please visit [https://docs.sonarsource.com/sonarlint/intellij/](https://docs.sonarsource.com/sonarlint/intellij/) to have a look at the new documentation website. We’ve improved the documentation as a whole, integrated the four SonarLint IDE extension docs together, and moved everything under the sonarsource.com domain to share a home with the SonarQube docs (SonarCloud to come in Q3 of 2023).
+>
+>More specifically, the content on this page now lives here: [https://docs.sonarsource.com/sonarlint/intellij/getting-started/installation/](https://docs.sonarsource.com/sonarlint/intellij/getting-started/installation/) 
+>
+>*These GitHub wikis will no longer be updated after 09.01.2023* but no worries, we’ll keep them around for a while for those running previous versions of SonarLint for IntelliJ.
+>
+>
+---
+
 # Installation
 
 The easiest way to install the SonarLint plugin is to search the marketplace from the IDE.
@@ -26,6 +37,12 @@ To install the zip, you can go to `File` > `Settings` > `Plugins`, click on the 
    ![Offline Install](images/getting-started/install_offline.png "Offline Install")
 
 # Supported languages
+
+> ⓘ **NOTE**
+>
+>The content in this section now lives on the new [Rules page](https://docs.sonarsource.com/sonarlint/intellij/getting-started/installation/). 
+>
+---
 
 | Language &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | IntelliJ IDEA & Android Studio  | CLion   | Rider   | (DataGrip, Php Storm, PyCharm, RubyMine, and WebStorm)  |
 | :-------- | :-----: | :-----: | :-----: | :-----: |
